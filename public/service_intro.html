@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Music - Service Introduction</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Pretendard', sans-serif;
+        }
+
+        @media print {
+            .no-print {
+                display: none;
+            }
+
+            body {
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 text-gray-900 leading-relaxed">
+
+    <!-- Control Bar -->
+    <div
+        class="fixed top-0 left-0 w-full bg-slate-900 text-white p-4 flex justify-between items-center z-50 no-print shadow-md">
+        <div class="font-bold text-lg">Make Music Service Introduction</div>
+        <button onclick="window.print()"
+            class="bg-blue-600 hover:bg-blue-500 text-white px-6 py-2 rounded-lg font-bold transition-colors shadow-lg">
+            PDF로 저장 / 인쇄
+        </button>
+    </div>
+
+    <!-- Document Container -->
+    <div
+        class="max-w-[210mm] mx-auto bg-white shadow-2xl my-20 p-[15mm] min-h-[297mm] print:m-0 print:shadow-none print:w-full">
+
+        <!-- Cover -->
+        <div class="flex flex-col justify-between h-[900px] border-b-2 border-gray-100 pb-10 mb-10">
+            <div class="pt-20">
+                <div class="text-blue-600 font-bold tracking-widest uppercase mb-4">Brand Sound Identity Solution</div>
+                <h1 class="text-6xl font-black mb-6 leading-tight">
+                    브랜드의<br>
+                    <span class="text-blue-600">목소리</span>를<br>
+                    찾아드립니다.
+                </h1>
+                <p class="text-2xl text-gray-500 font-light">Make Music Service Introduction Ver 1.0</p>
+            </div>
+            <div class="flex justify-between items-end">
+                <div>
+                    <h2 class="text-2xl font-bold mb-2">Make Music</h2>
+                    <p class="text-gray-500">AI Based Sound Branding Agency</p>
+                </div>
+                <div class="text-right text-gray-400 text-sm">
+                    www.makemusic.kr<br>
+                    contact@makemusic.kr
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 1 : About -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-blue-900 border-l-4 border-blue-600 pl-4">About Make Music</h2>
+            <div class="prose max-w-none text-gray-700">
+                <p class="text-lg mb-4">
+                    <strong>메이크 뮤직(Make Music)</strong>은 인공지능(AI) 기술과 전문 사운드 엔지니어링을 결합하여,
+                    비즈니스에 최적화된 청각적 경험(Sound Experience)을 제공하는 브랜드 사운드 에이전시입니다.
+                </p>
+                <p class="mb-4">
+                    시각적 로고만큼이나 중요한 것이 바로 '청각적 로고'입니다.
+                    우리는 고객이 매장에 들어서는 순간부터 브랜드의 이미지를 직관적으로 느낄 수 있도록
+                    고유한 무드와 정체성을 담은 음악을 제작합니다.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 2 : Why Sound? -->
+        <section class="mb-16 bg-blue-50 p-8 rounded-2xl">
+            <h2 class="text-2xl font-bold mb-6 text-blue-900">왜 사운드 브랜딩인가요?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-4xl mb-4">🧠</div>
+                    <h3 class="font-bold text-lg mb-2">기억의 강화</h3>
+                    <p class="text-sm text-gray-600">청각 정보는 시각 정보보다 뇌의 기억 중추에 더 빠르고 강력하게 도달하여 브랜드 회상률을 높입니다.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-4xl mb-4">🛍️</div>
+                    <h3 class="font-bold text-lg mb-2">매출 증대</h3>
+                    <p class="text-sm text-gray-600">매장에 어울리는 템포와 무드의 음악은 고객의 체류 시간을 늘리고 구매 욕구를 자극합니다.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-4xl mb-4">💎</div>
+                    <h3 class="font-bold text-lg mb-2">차별화된 가치</h3>
+                    <p class="text-sm text-gray-600">저작권 걱정 없는 오리지널 사운드로 경쟁사와 차별화된 브랜드 고유의 분위기를 완성합니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3 : Service Process -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-blue-900 border-l-4 border-blue-600 pl-4">Process</h2>
+            <div class="space-y-6">
+                <div class="flex items-start">
+                    <div
+                        class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl mr-6">
+                        1</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900">브랜드 분석 및 컨설팅</h3>
+                        <p class="text-gray-600 mt-1">업종, 타겟 고객, 브랜드 컬러 등을 분석하여 사운드 키워드를 도출합니다.</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <div
+                        class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl mr-6">
+                        2</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900">AI 초안 생성</h3>
+                        <p class="text-gray-600 mt-1">Make Music의 생성형 AI 사운드 엔진을 통해 10가지 이상의 초안 멜로디를 제작합니다.</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <div
+                        class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl mr-6">
+                        3</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900">전문가 믹싱 & 마스터링</h3>
+                        <p class="text-gray-600 mt-1">선택된 초안을 바탕으로 전문 오디오 엔지니어가 악기 구성, 볼륨 밸런스, 공간감을 최적화합니다.</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <div
+                        class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl mr-6">
+                        4</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900">저작권 양도 및 최종 전달</h3>
+                        <p class="text-gray-600 mt-1">완성된 음원의 모든 저작재산권을 클라이언트에게 양도하며, 즉시 사용 가능한 고음질 파일(WAV/MP3)로 제공합니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4 : Contact -->
+        <section class="mt-20 pt-10 border-t border-gray-200">
+            <h2 class="text-2xl font-bold mb-4 text-gray-900">Contact Us</h2>
+            <div class="flex flex-col md:flex-row justify-between text-gray-600">
+                <div class="mb-4 md:mb-0">
+                    <p class="font-bold text-black mb-1">Make Music HQ</p>
+                    <p>서울시 강남구 테헤란로 123, 메이크타워 10층</p>
+                </div>
+                <div>
+                    <p class="mb-1"><strong>Tel:</strong> 02-1234-5678</p>
+                    <p><strong>Email:</strong> contact@makemusic.kr</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+
+</html>
